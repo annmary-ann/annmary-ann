@@ -92,7 +92,7 @@ The problems I enjoy most sit where infrastructure, data and product meet. I lik
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
       <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="Postgres + pgvector" />
       <img src="https://img.shields.io/badge/RAG-4338ca?style=flat-square" alt="RAG" /><br/><br/>
-      <a href="https://github.com/annmary-ann/themis">Repo</a> · <a href="https://github.com/annmary-ann/themis/releases/tag/v1.0.0">v1.0.0</a> · <a href="https://annmaryvinod.vercel.app/blog/building-themis-legal-ai-assistant">Earlier write-up (prototype)</a>
+      <a href="https://github.com/annmary-ann/themis">Repo</a> · <a href="https://github.com/annmary-ann/themis/releases/tag/v1.0.0">v1.0.0</a> · <a href="https://annmaryvinod.vercel.app/blog/themis-legal-research-agent-that-wont-fabricate-citations">Read the write-up →</a>
     </td>
     <td width="50%" valign="top">
       <h3>🧠 ThoughtTrails</h3>
