@@ -87,11 +87,12 @@ The problems I enjoy most sit where infrastructure, data and product meet. I lik
   <tr>
     <td width="50%" valign="top">
       <h3>⚖️ Themis</h3>
-      An agentic AI legal assistant that combines LLMs and RAG for context-aware legal research.<br/><br/>
+      A legal research agent over 10 years of Indian Supreme Court judgments that never shows a citation it can't back up: every sentence is checked against the paragraph it cites, and unsupported ones are removed before you see the answer. Runs free on a laptop with a local model.<br/><br/>
       <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" alt="LangGraph" />
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="Postgres + pgvector" />
       <img src="https://img.shields.io/badge/RAG-4338ca?style=flat-square" alt="RAG" /><br/><br/>
-      <a href="https://annmaryvinod.vercel.app/blog/building-themis-legal-ai-assistant">Read the write-up →</a>
+      <a href="https://github.com/annmary-ann/themis">Repo</a> · <a href="https://github.com/annmary-ann/themis/releases/tag/v1.0.0">v1.0.0</a> · <a href="https://annmaryvinod.vercel.app/blog/building-themis-legal-ai-assistant">Earlier write-up (prototype)</a>
     </td>
     <td width="50%" valign="top">
       <h3>🧠 ThoughtTrails</h3>
